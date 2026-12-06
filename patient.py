@@ -154,9 +154,3 @@ if __name__ == "__main__":
         patient1.weight = -10
     except ValueError as e:
         print(f"Ошибка: {e}")
-
-
-def broken_method():
- 
-pass
-
